@@ -35,11 +35,5 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
-  },
-  "devDependencies": {
-    "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-tools": "^0.0.1-rc.1",
-    "@types/node": "^26.4.0",
-    "typescript": "^7.0.2"
   }
 }
